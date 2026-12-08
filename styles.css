@@ -1,0 +1,277 @@
+
+/* Réinitialisation et base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system,'Segoe UI', Roboto, Arial, sans-serif;
+  background-color:  #e5e7eb;
+  color: #1f2937;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* En-tête */
+.header {
+  background-color: #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 16px 32px;
+  border-bottom: 0.9px solid black; 
+  padding-bottom: 15px;          
+}
+
+.logo-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 1.6rem;
+  background-color: #f3f4f6;
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header h1 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.header p {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* Grille principale à deux colonnes */
+.container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 28px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 24px;
+  align-items: start;
+  flex: 1;
+}
+
+/* Cartes principales (Recette & Commentaires) */
+.recipe-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+.carte{
+  background-color: #fafafa;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+.comments-section{
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 10px 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+/* Typographie des cartes */
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.comments-section h2 {
+  font-size: 1.3rem;
+  margin-bottom: 18px;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 22px;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+/* Listes de la recette */
+ul,
+ol {
+  padding-left: 20px;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* Formulaire */
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #1f2937;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: #111827;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]::placeholder,
+textarea::placeholder {
+  color: #9ca3af;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.hint {
+  font-size: 0.78rem;
+  color: #6b7280;
+  margin-top: 5px;
+}
+
+/* Bouton Publier */
+.btn-submit {
+  width: 100%;
+  background-color: #1a56db;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+  background-color: #1e40af;
+}
+
+/* Message d'erreur */
+.error-box {
+  margin-top: 14px;
+  background-color: #fee2e2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+/* Section liste des commentaires */
+.comments-section h2:nth-of-type(2) {
+  margin-top: 28px;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.comment-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  background-color: #ffffff;
+  gap: 12px;
+}
+
+.comment-card h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.comment-card p {
+  font-size: 0.92rem;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+/* Bouton Supprimer */
+.btn-delete {
+  background: none;
+  border: none;
+  color: #dc2626;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  transition: opacity 0.2s;
+}
+
+.btn-delete:hover {
+  opacity: 0.75;
+}
+.footer {
+  border-top: 0.5px solid black; 
+  padding-top: 1rem;             
+  margin-top: 2rem;              
+  text-align: center;            
+  color: #64748b;                
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* Responsive mobile */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}

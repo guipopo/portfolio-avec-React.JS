@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Le Carnet Gourmand — Avis des lecteurs</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+
+  <!-- En-tête -->
+  <header class="header">
+    <div class="logo-container">
+      <span class="logo-icon">&#127858;</span>
+      <div>
+        <h1>Le Carnet Gourmand</h1>
+        <p>Avis des lecteurs</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenu principal en deux colonnes -->
+  <main class="container">
+
+    <!-- Colonne de gauche -->
+
+
+    <section class="recipe-card">
+      <h2>Pâtes crémeuses au citron</h2>
+      <p class="subtitle">Laissez votre avis sur cette recette grâce au formulaire ci-contre.</p>
+
+<article class="carte">
+      <h3>Ingrédients</h3>
+      <ul>
+        <li>Pâtes</li>
+        <li>Crème</li>
+        <li>Citron</li>
+        <li>Parmesan</li>
+      </ul>
+
+      <h3>Préparation</h3>
+      <ol>
+        <li>Cuire les pâtes.</li>
+        <li>Mélanger la crème et le citron.</li>
+        <li>Ajouter le parmesan.</li>
+      </ol>
+</article>
+    </section>
+    
+
+    <!-- Colonne de droite -->
+
+
+    <section class="comments-section">
+      <h2>Laisser un commentaire</h2>
+
+      <form id="comment-form" novalidate>
+        <div class="form-group">
+          <label for="author-name">Votre nom</label>
+          <input type="text" id="author-name" placeholder="Ex : Léa">
+          <small class="hint">Minimum 2 caractères</small>
+        </div>
+
+        <div class="form-group">
+          <label for="comment-text">Votre commentaire</label>
+          <textarea id="comment-text" rows="4" placeholder="Votre avis sur la recette..."></textarea>
+          <small class="hint">Minimum 10 caractères</small>
+        </div>
+
+        <button type="submit" class="btn-submit">Publier</button>
+
+        <!-- Message d'erreur -->
+        <p id="error-message" class="error-box" hidden>
+          Le nom doit contenir au moins 2 caractères.
+        </p>
+      </form>
+
+      <h2>Commentaires</h2>
+
+      <div id="comments-list" class="comments-list">
+        <!-- Commentaire 1 -->
+        <article class="comment-card">
+          <h4>Téo</h4>
+          <p>Superbe recette !</p>
+          <button type="button" class="btn-delete">&#128465;&#65039; Supprimer</button>
+        </article>
+
+        <!-- Commentaire 2 -->
+        <article class="comment-card">
+          <h4>Léa</h4>
+          <p>Test de commentaire</p>
+          <button type="button" class="btn-delete">&#128465;&#65039; Supprimer</button>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <p>Devoir JavaScript — Frontend</p>
+  </footer>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
